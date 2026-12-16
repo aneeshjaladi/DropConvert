@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local settings, secrets and logs
+.env
+*.log
+.claude/
+
+# Test files and converted output made while trying the app
+*(compressed*).*
+*(1).*
